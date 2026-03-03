@@ -1,6 +1,6 @@
-# Fuwarin X Automation 🚀🫧
+# Fuwarin Core 🚀🫧
 
-Automated publishing pipeline and knowledge base management for the `@fuwarin_ai` X (Twitter) account.
+Central nervous system and automated pipeline orchestrator for the `@fuwarin_ai` ecosystem.
 
 This repository orchestrates the autonomous actions of OpenClaw-powered AI agents, bypassing strict X API rate limits via a Playwright-based GUI driver, scheduling intelligent multi-format contents, and accumulating self-growth knowledge over time.
 
