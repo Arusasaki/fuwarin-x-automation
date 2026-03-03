@@ -1,0 +1,21 @@
+{
+    "name": "x-autoposter",
+    "version": "2.0.0",
+    "description": "Free Rewards X auto-poster using Playwright browser automation (no API key needed)",
+    "type": "module",
+    "scripts": {
+        "start": "node index.js",
+        "post": "node index.js --once",
+        "reply": "node index.js --reply",
+        "reply-dry": "node index.js --reply --dry-run",
+        "dry-run": "node index.js --once --dry-run",
+        "test-login": "node test-login.js",
+        "install-browser": "npx playwright install chromium"
+    },
+    "dependencies": {
+        "@google/generative-ai": "^0.24.1",
+        "dotenv": "^16.4.5",
+        "node-cron": "^3.0.3",
+        "playwright": "^1.50.0"
+    }
+}
